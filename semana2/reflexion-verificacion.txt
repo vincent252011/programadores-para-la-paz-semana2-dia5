@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:vincent gonzalez
+Fecha:29/04/2026
+Nombre de la rama:vincent_enrique_gonzalez_espitia
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -11,4 +11,11 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta:la informatica tiene varios dilemas como:compartir informacion verificada por que puede afectar a
+la sociedad o persona de la que sea la información ,en cambio la informacion responsable les da a la 
+comunidad confianza y en algunos casos les favorece como el aviso respecto a lo relacionado con paros ,economia
+cultura,arte,etica,religion entre otros ,otro tema fundamental es el acceso a esta ,la inclusion de esta
+es que el acceso es casi siempre digital, ya que la imprenta es un sistema muy lento la informacion solo
+se obtiene por el internet,la informacion del formulario participa tiene que ver con la participacion ciu-
+ciudadana ya que apoya la participacion ciudadana de forma que la sociedad participe poniendo su opinion 
+sobre ideas necesidades etc.
